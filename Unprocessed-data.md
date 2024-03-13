@@ -16,7 +16,7 @@ Known limitations: None
 
 ## census2021
 
-Description: Download census dataset fron StatCan and uploading unprocessed dataset to BigQuery
+Description: Download census dataset fron StatCan and upload to BigQuery
 
 Original source: https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger/comp/GetFile.cfm?Lang=E&FILETYPE=CSV&GEONO=006_Ontario
 
